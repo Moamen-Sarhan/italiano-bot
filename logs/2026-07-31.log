@@ -1,0 +1,138 @@
+[2026-07-31T02:03:26.888Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:28.134Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:29.410Z] [ERROR] فشل إرسال DM للمستخدم 3 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:30.964Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:03:31.749Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:31.855Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:03:32.673Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:33.147Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:33.958Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:34.437Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:35.226Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:03:41.570Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:03:43.061Z] [SUCCESS] تم إنشاء تذكرة #15 في القناة ticket-moamen-srn-0-15
+[2026-07-31T02:04:17.537Z] [ERROR] فشل حفظ الرد: Unknown column 'message' in 'field list'
+[2026-07-31T02:05:11.452Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:11:48.176Z] [ERROR] خطأ في معالجة الزر: Unknown Channel
+[2026-07-31T02:11:48.373Z] [ERROR] Uncaught Exception: Unknown interaction
+[2026-07-31T02:17:11.104Z] [INFO] تم تحميل الحدث: interactionCreate
+[2026-07-31T02:17:11.109Z] [INFO] تم تحميل الحدث: messageCreate
+[2026-07-31T02:17:11.120Z] [INFO] تم تحميل الحدث: ready
+[2026-07-31T02:17:11.128Z] [INFO] تم تحميل الأمر: ticket
+[2026-07-31T02:17:11.156Z] [ERROR] Uncaught Exception: listen EADDRINUSE: address already in use :::3002
+[2026-07-31T02:17:12.567Z] [SUCCESS] ✅ البوت يعمل! Italiano#6632
+[2026-07-31T02:17:12.849Z] [INFO] تم تسجيل الأمر /ticket
+[2026-07-31T02:17:12.850Z] [INFO] 🔄 بدأ تشغيل معالج الأوامر (Worker)
+[2026-07-31T02:18:12.668Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:18:13.189Z] [ERROR] فشل تنفيذ الأمر #29: الرول غير موجود
+[2026-07-31T02:18:13.300Z] [ERROR] فشل تنفيذ الأمر #29: الرول غير موجود
+[2026-07-31T02:18:17.467Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:18:17.942Z] [ERROR] فشل تنفيذ الأمر #31: الرول غير موجود
+[2026-07-31T02:18:17.971Z] [ERROR] فشل تنفيذ الأمر #31: الرول غير موجود
+[2026-07-31T02:18:42.544Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:18:42.977Z] [ERROR] فشل تنفيذ الأمر #33: الرول غير موجود
+[2026-07-31T02:18:43.056Z] [ERROR] فشل تنفيذ الأمر #33: الرول غير موجود
+[2026-07-31T02:19:22.635Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:19:23.041Z] [ERROR] فشل تنفيذ الأمر #35: الرول غير موجود
+[2026-07-31T02:19:23.150Z] [ERROR] فشل تنفيذ الأمر #35: الرول غير موجود
+[2026-07-31T02:20:42.735Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:20:43.162Z] [ERROR] فشل تنفيذ الأمر #37: الرول غير موجود
+[2026-07-31T02:20:43.255Z] [ERROR] فشل تنفيذ الأمر #37: الرول غير موجود
+[2026-07-31T02:52:20.663Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T02:53:45.724Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:53:46.992Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:53:47.604Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:53:48.241Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:53:48.917Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T02:53:50.176Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:13:58.670Z] [INFO] تم تحميل الحدث: interactionCreate
+[2026-07-31T03:13:58.677Z] [INFO] تم تحميل الحدث: messageCreate
+[2026-07-31T03:13:58.689Z] [INFO] تم تحميل الحدث: ready
+[2026-07-31T03:13:58.701Z] [INFO] تم تحميل الأمر: ticket
+[2026-07-31T03:13:58.737Z] [INFO] 🌐 API Server يعمل على المنفذ 3002
+[2026-07-31T03:13:59.864Z] [SUCCESS] ✅ البوت يعمل! Italiano#6632
+[2026-07-31T03:14:00.103Z] [INFO] تم تسجيل الأمر /ticket
+[2026-07-31T03:14:00.104Z] [INFO] 🔄 بدأ تشغيل معالج الأوامر (Worker)
+[2026-07-31T03:15:01.367Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T03:16:26.277Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:16:27.630Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:16:28.903Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:19:05.949Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:19:07.376Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:19:08.749Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:20:36.096Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:20:37.562Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:20:38.838Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:37:22.531Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:37:24.126Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:37:25.445Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:40:32.865Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T03:53:36.992Z] [INFO] تم تحميل الحدث: interactionCreate
+[2026-07-31T03:53:36.998Z] [INFO] تم تحميل الحدث: messageCreate
+[2026-07-31T03:53:37.010Z] [INFO] تم تحميل الحدث: ready
+[2026-07-31T03:53:37.020Z] [INFO] تم تحميل الأمر: ticket
+[2026-07-31T03:53:37.050Z] [INFO] 🌐 API Server يعمل على المنفذ 3002
+[2026-07-31T03:53:38.101Z] [SUCCESS] ✅ البوت يعمل! Italiano#6632
+[2026-07-31T03:53:38.330Z] [INFO] تم تسجيل الأمر /ticket
+[2026-07-31T03:53:38.331Z] [INFO] 🔄 بدأ تشغيل معالج الأوامر (Worker)
+[2026-07-31T03:54:04.300Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:54:05.586Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T03:54:06.834Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T04:11:14.882Z] [INFO] تم تحميل الحدث: interactionCreate
+[2026-07-31T04:11:14.887Z] [INFO] تم تحميل الحدث: messageCreate
+[2026-07-31T04:11:14.898Z] [INFO] تم تحميل الحدث: ready
+[2026-07-31T04:11:14.946Z] [INFO] تم تحميل الأمر: ticket
+[2026-07-31T04:11:15.027Z] [INFO] 🌐 API Server يعمل على المنفذ 3002
+[2026-07-31T04:11:16.143Z] [SUCCESS] ✅ البوت يعمل! Italiano#6632
+[2026-07-31T04:11:16.461Z] [INFO] تم تسجيل الأمر /ticket
+[2026-07-31T04:11:16.462Z] [INFO] 🔄 بدأ تشغيل معالج الأوامر (Worker)
+[2026-07-31T04:11:47.863Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T04:11:49.042Z] [ERROR] فشل تنفيذ الأمر #48: Missing Permissions
+[2026-07-31T11:23:29.661Z] [SUCCESS] تم إنشاء تذكرة #16 في القناة ticket-moamen-srn-0-16
+[2026-07-31T14:07:04.225Z] [INFO] تم تحميل الحدث: interactionCreate
+[2026-07-31T14:07:04.230Z] [INFO] تم تحميل الحدث: messageCreate
+[2026-07-31T14:07:04.240Z] [INFO] تم تحميل الحدث: ready
+[2026-07-31T14:07:04.250Z] [INFO] تم تحميل الأمر: ticket
+[2026-07-31T14:07:04.286Z] [INFO] 🌐 API Server يعمل على المنفذ 3002
+[2026-07-31T14:07:05.585Z] [SUCCESS] ✅ البوت يعمل! Italiano#6632
+[2026-07-31T14:07:05.826Z] [INFO] تم تسجيل الأمر /ticket
+[2026-07-31T14:07:05.827Z] [INFO] 🔄 بدأ تشغيل معالج الأوامر (Worker)
+[2026-07-31T14:09:21.534Z] [INFO] تم تحميل الحدث: interactionCreate
+[2026-07-31T14:09:21.539Z] [INFO] تم تحميل الحدث: messageCreate
+[2026-07-31T14:09:21.549Z] [INFO] تم تحميل الحدث: ready
+[2026-07-31T14:09:21.557Z] [INFO] تم تحميل الأمر: ticket
+[2026-07-31T14:09:21.584Z] [INFO] 🌐 API Server يعمل على المنفذ 3002
+[2026-07-31T14:09:22.744Z] [SUCCESS] ✅ البوت يعمل! Italiano#6632
+[2026-07-31T14:09:23.022Z] [INFO] تم تسجيل الأمر /ticket
+[2026-07-31T14:09:23.022Z] [INFO] 🔄 بدأ تشغيل معالج الأوامر (Worker)
+[2026-07-31T14:10:44.171Z] [SUCCESS] تم إرسال DM للمستخدم moamen_srn (1)
+[2026-07-31T14:10:46.268Z] [ERROR] فشل تنفيذ الأمر #51: فشل تغيير النيكネーム: Missing Permissions
+[2026-07-31T14:11:08.094Z] [ERROR] فشل حفظ الرد: Unknown column 'message' in 'field list'
+[2026-07-31T14:11:59.709Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T14:12:01.105Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T14:12:02.466Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T14:20:24.409Z] [WARN] إعادة المحاولة (2 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T14:20:25.722Z] [WARN] إعادة المحاولة (1 متبقية) بسبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T14:20:27.046Z] [ERROR] فشل إرسال DM للمستخدم 2 - السبب: Cannot send messages to this user due to having no mutual guilds
+[2026-07-31T16:05:13.237Z] [INFO] تم تحميل الحدث: interactionCreate
+[2026-07-31T16:05:13.244Z] [INFO] تم تحميل الحدث: messageCreate
+[2026-07-31T16:05:13.252Z] [INFO] تم تحميل الحدث: ready
+[2026-07-31T16:05:13.259Z] [INFO] تم تحميل الأمر: ticket
+[2026-07-31T16:05:13.290Z] [INFO] 🌐 API Server يعمل على المنفذ 3002
+[2026-07-31T16:05:14.797Z] [SUCCESS] ✅ البوت يعمل! Italiano#6632
+[2026-07-31T16:05:15.103Z] [INFO] تم تسجيل الأمر /ticket
+[2026-07-31T16:05:15.105Z] [INFO] 🔄 بدأ تشغيل معالج الأوامر (Worker)
+[2026-07-31T16:07:42.336Z] [SUCCESS] تم إنشاء تذكرة #17 في القناة ticket-moamen-srn-0-17
+[2026-07-31T16:07:55.808Z] [SUCCESS] تم إنشاء تذكرة #18 في القناة ticket-moamen-srn-0-18
+[2026-07-31T16:08:08.967Z] [ERROR] خطأ في معالجة الزر: Unknown Channel
+[2026-07-31T16:08:09.179Z] [ERROR] Uncaught Exception: Unknown interaction
+[2026-07-31T16:08:18.171Z] [ERROR] خطأ في معالجة الزر: Unknown Channel
+[2026-07-31T16:08:18.388Z] [ERROR] Uncaught Exception: Unknown interaction
+[2026-07-31T16:09:09.516Z] [INFO] تم تحميل الحدث: interactionCreate
+[2026-07-31T16:09:09.522Z] [INFO] تم تحميل الحدث: messageCreate
+[2026-07-31T16:09:09.529Z] [INFO] تم تحميل الحدث: ready
+[2026-07-31T16:09:09.535Z] [INFO] تم تحميل الأمر: ticket
+[2026-07-31T16:09:09.591Z] [INFO] 🌐 API Server يعمل على المنفذ 3002
+[2026-07-31T16:09:10.859Z] [SUCCESS] ✅ البوت يعمل! Italiano#6632
+[2026-07-31T16:09:11.087Z] [INFO] تم تسجيل الأمر /ticket
+[2026-07-31T16:09:11.088Z] [INFO] 🔄 بدأ تشغيل معالج الأوامر (Worker)
